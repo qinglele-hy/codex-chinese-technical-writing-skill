@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chinese Citation Writing"
+  short_description: "Write concrete Chinese report prose."
+  default_prompt: "Use this skill to write polished Chinese thesis, report, and lab-reflection prose."
